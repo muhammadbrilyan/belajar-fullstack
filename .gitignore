@@ -9,3 +9,6 @@ Thumbs.db
 # Referensi desain (bukan bagian aplikasi)
 *.webp
 screencapture-*.png
+
+.vercel
+.env*
