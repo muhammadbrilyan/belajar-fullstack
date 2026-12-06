@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="auto">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code Quest: 180 Hari Full Stack</title>
+<meta name="description" content="Petualangan belajar full stack web programming (MERN) selama 180 hari, dikemas seperti game retro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Montserrat:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css" id="hljs-dark">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css" id="hljs-light" disabled>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%236E0B10'/><rect x='3' y='3' width='4' height='4' fill='%23FFC20E'/><rect x='9' y='3' width='4' height='4' fill='%23FFC20E'/><rect x='3' y='9' width='4' height='4' fill='%23FFC20E'/><rect x='9' y='9' width='4' height='4' fill='%23FFC20E'/></svg>">
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#/beranda" class="nav-logo" aria-label="Code Quest - Beranda">
+      <span class="nav-logo-mark" aria-hidden="true"></span>
+      <span class="nav-logo-text">CODE<span>QUEST</span></span>
+    </a>
+    <nav class="nav-menu" id="nav-menu" aria-label="Menu utama">
+      <a href="#/beranda" data-route="beranda">Beranda</a>
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/roadmap" data-route="roadmap">Roadmap</a>
+      <a href="#/playground" data-route="playground">Playground</a>
+      <a href="#/catatan" data-route="catatan">Catatan</a>
+      <a href="#/lencana" data-route="lencana">Lencana</a>
+    </nav>
+    <div class="nav-right">
+      <div class="nav-chip" id="nav-chip" title="Level, XP, dan hari ke-"></div>
+      <button class="nav-icon-btn" id="btn-palette" aria-label="Command palette (Ctrl+K)" title="Cari / Command palette (Ctrl+K)">🔍</button>
+      <button class="nav-icon-btn" id="btn-theme" aria-label="Ganti tema" title="Ganti tema">◐</button>
+      <button class="nav-icon-btn" id="btn-settings" aria-label="Pengaturan" title="Pengaturan">⚙</button>
+      <button class="nav-hamburger" id="btn-hamburger" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="nav-logo-text footer-logo">CODE<span>QUEST</span></div>
+      <p>180 hari petualangan full stack.<br>Dibuat untuk belajar rajin, satu hari dalam satu waktu.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Jalur Belajar</h4>
+      <a href="#/roadmap">Roadmap 180 Hari</a>
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/lencana">Lencana</a>
+    </div>
+    <div class="footer-col">
+      <h4>Alat</h4>
+      <a href="#/playground">Playground</a>
+      <a href="#/catatan">Catatan</a>
+      <a href="#/beranda">Beranda</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tips</h4>
+      <p>30-60 menit per hari.<br>Konsisten lebih penting daripada cepat.</p>
+    </div>
+  </div>
+  <div class="footer-marquee" aria-hidden="true"><span>★ INSERT COIN ★ LEVEL UP ★ BOSS CLEARED ★ KONSISTEN 45 MENIT ★ INSERT COIN ★ LEVEL UP ★ BOSS CLEARED ★ KONSISTEN 45 MENIT ★</span></div>
+  <div class="footer-copy">© 2026 Code Quest — untuk pemakaian pribadi.</div>
+</footer>
+
+<div id="toast-root" class="toast-root" aria-live="polite"></div>
+<div id="overlay-root"></div>
+
+<!-- CDN: marked + highlight.js (pinned) -->
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+<!-- Data konten (dimuat sebelum app) -->
+<script src="data/_helper.js"></script>
+<script src="data/fase-01-html.js"></script>
+<script src="data/fase-02-css.js"></script>
+<script src="data/fase-03-javascript.js"></script>
+<script src="data/fase-04-practice-problems.js"></script>
+<script src="data/fase-05-advanced-js.js"></script>
+<script src="data/fase-06-mini-apps.js"></script>
+<script src="data/fase-07-tools-git.js"></script>
+<script src="data/fase-08-react.js"></script>
+<script src="data/fase-09-react-practice.js"></script>
+<script src="data/fase-10-backend-node.js"></script>
+<script src="data/fase-11-practice-apis.js"></script>
+<script src="data/fase-12-mongodb.js"></script>
+<script src="data/fase-13-db-integration.js"></script>
+<script src="data/fase-14-fullstack.js"></script>
+<script src="data/fase-15-build-full-app.js"></script>
+<script src="data/fase-16-deployment.js"></script>
+
+<!-- Aplikasi -->
+<script src="js/state.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/pg-core.js"></script>
+<script src="js/router.js"></script>
+<script src="js/page-beranda.js"></script>
+<script src="js/page-dashboard.js"></script>
+<script src="js/page-roadmap.js"></script>
+<script src="js/page-hari.js"></script>
+<script src="js/page-playground.js"></script>
+<script src="js/page-catatan.js"></script>
+<script src="js/page-lencana.js"></script>
+<script src="js/page-settings.js"></script>
+<script src="js/palette.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
